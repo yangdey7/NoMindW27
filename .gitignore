@@ -1,5 +1,5 @@
-/data_splits/
+/week1/data_splits/
 
 # Private Week 1 results
-/week1_results_20261225_103833_643289/week1_manual_review_100.csv
-/week1_results_20261225_103833_643289/private_cleaned.jsonl
+/week1/week1_results_20261225_103833_643289/week1_manual_review_100.csv
+/week1/week1_results_20261225_103833_643289/private_cleaned.jsonl
