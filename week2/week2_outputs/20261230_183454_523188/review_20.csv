@@ -1,0 +1,21 @@
+﻿Example,Syllable,Previous,Bits,Syllable count,Pair count,Previous count,My explanation,Reviewer check,Hint
+1,འཚོལཝ་,མེད་,23.859,0,0,723,,,Unseen syllable.
+2,ནིའབད་,ཞུ་,23.62,0,0,3226,,,Unseen syllable.
+3,སྨོ,ནི་,20.64,5,0,3088,,,"Known syllable, unseen pair."
+4,ཚོད,ཚུན་,20.275,0,0,94,,,Unseen syllable.
+5,དཔྱལ་,ད་,19.881,0,0,6253,,,Unseen syllable.
+6,ཟེན་,དོ་,19.864,0,0,523,,,Unseen syllable.
+7,ཅོ་,བརྒྱ་,19.201,0,0,412,,,Unseen syllable.
+8,ཁུངས་,མེད་,19.201,103,0,723,,,"Known syllable, unseen pair."
+9,བཙུགསན་,འགོ་,19.169,2,0,245,,,"Known syllable, unseen pair."
+10,དཔོ་,ཚོགས་,18.862,0,0,1425,,,Unseen syllable.
+11,མཐུལ་,ཚུ་,18.835,0,0,1800,,,Unseen syllable.
+12,སྤུངས་,<s>,18.756,0,0,8143,,,Unseen syllable.
+13,ཧྲེག་,ལས་,18.731,0,0,4090,,,Unseen syllable.
+14,ཐོན,མ་,18.712,0,0,2122,,,Unseen syllable.
+15,ཉིག་,ལོ་,18.582,3,0,354,,,"Known syllable, unseen pair."
+16,ཅན,སྐྱོན་,18.397,1,0,21,,,"Known syllable, unseen pair."
+17,ཞེས་,<s>,18.28,1,0,8143,,,"Known syllable, unseen pair."
+18,འམ་,<s>,18.28,1,0,8143,,,"Known syllable, unseen pair."
+19,ཧཱ་,<s>,18.28,1,0,8143,,,"Known syllable, unseen pair."
+20,ཇི་,མིན་,18.111,0,0,233,,,Unseen syllable.
