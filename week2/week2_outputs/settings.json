@@ -1,22 +1,47 @@
 {
-  "order": 3,
-  "cutoff_bits": 12.63572232929851,
+  "order": 2,
+  "cutoff_bits": 13.063016724716757,
   "review_budget": 194,
   "corpus_source": "campaign-5-review-pairs-2026-12-21.jsonl",
-  "split_seed": 42,
-  "split_rows": {
-    "train": 4551,
-    "validation": 973,
-    "test": 976
+  "split_method": "clip number blocks v2",
+  "clip_ranges": {
+    "train": [
+      1,
+      4500
+    ],
+    "validation": [
+      4521,
+      5480
+    ],
+    "test": [
+      5501,
+      6580
+    ]
   },
-  "training_finals": 4495,
-  "training_segments": 8143,
-  "validation_scored": 969,
-  "validation_unscored": 4,
-  "validation_positive": 442,
-  "validation_any_edit": 717,
-  "highlighted": 2024,
-  "changed_at_highlight": 448,
+  "gap_ranges": [
+    [
+      4501,
+      4520
+    ],
+    [
+      5481,
+      5500
+    ]
+  ],
+  "excluded_rows": 40,
+  "split_rows": {
+    "train": 4518,
+    "validation": 968,
+    "test": 974
+  },
+  "training_finals": 4465,
+  "training_segments": 7701,
+  "validation_scored": 967,
+  "validation_unscored": 1,
+  "validation_positive": 544,
+  "validation_any_edit": 763,
+  "highlighted": 2025,
+  "changed_at_highlight": 511,
   "scoring": "Mean syllable surprise in bits. Tags and punctuation provide context.",
   "label": "Tsheg-separated text with tags and punctuation retained. SER above 5%.",
   "selection": "Smallest order within 1 percentage point of the best validation recall."
