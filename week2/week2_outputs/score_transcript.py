@@ -1,7 +1,7 @@
 import json
 import re
 import sys
-from collections import namedtuple
+from collections import Counter, namedtuple
 from math import log2
 from pathlib import Path
 from urllib.parse import unquote
@@ -24,6 +24,37 @@ def segments(text):
             part = []
     if part:
         yield part
+
+
+def add_k(count, previous_count, vocabulary_size, k=1.0):
+    if k <= 0:
+        raise ValueError("Use a positive k for smoothing.")
+    return (count + k) / (previous_count + k * vocabulary_size)
+
+
+def surprise_bits(probability):
+    return -log2(probability)
+
+
+def load_manual(path):
+    params = json.loads(path.read_text(encoding="utf-8"))
+    order, k = params["order"], params["k"]
+    counts, totals = Counter(), Counter()
+    for *tokens, count in params["counts"]:
+        counts[tuple(tokens)] = count
+        totals[tuple(tokens[:-1])] += count
+
+    def bits(history, word):
+        if order == 1:
+            context = ()
+        elif order == 2:
+            context = (history[-1],)
+        else:
+            context = (history[-2] if len(history) >= 2 else "<s>", history[-1])
+        probability = add_k(counts[context + (word,)], totals[context], params["vocab_size"], k)
+        return surprise_bits(probability)
+
+    return bits
 
 
 def load_model(path):
@@ -91,7 +122,8 @@ if __name__ == "__main__":
     sys.stdout.reconfigure(encoding="utf-8")
     folder = Path(__file__).resolve().parent
     settings = json.loads((folder / "settings.json").read_text(encoding="utf-8"))
-    model = load_model(folder / "model.arpa")
+    path = folder / settings["model_file"]
+    model = load_model(path) if settings["k"] is None else load_manual(path)
     if len(sys.argv) > 1:
         text = " ".join(sys.argv[1:])
     else:

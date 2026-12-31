@@ -1,8 +1,11 @@
-﻿Model,Smoothing,Avg. Surprise (bits),Perplexity,Found,Recall %,Precision %,Any edit recall %,Average precision,ms per text
-Speaking rate,,,,107,19.6691,55.1546,18.3486,0.5451,
-Frequency,Add-one,8.0541,265.7748,111,20.4044,57.2165,19.7903,0.6005,0.2069
-Hand bigram,Add-one,7.2799,155.4063,124,22.7941,63.9175,19.5282,0.6253,0.1648
-KenLM 2,Modified Kneser-Ney,5.2935,39.2196,137,25.1838,70.6186,20.4456,0.6662,0.2589
-KenLM 3,Modified Kneser-Ney,4.8689,29.2193,139,25.5515,71.6495,20.4456,0.6620,0.3040
-KenLM 4,Modified Kneser-Ney,4.8547,28.9338,138,25.3676,71.1340,20.3145,0.6626,0.3270
-KenLM 5,Modified Kneser-Ney,4.8502,28.8442,137,25.1838,70.6186,20.1835,0.6629,0.2946
+﻿Model,Smoothing,Avg. Surprise (bits),Perplexity,Found,Recall %,Precision %,Any edit recall %,Average precision,ms per text,Order,k
+Speaking rate,,,,107,19.6691,55.1546,18.3486,0.5451,,,
+Hand unigram,Add-one,8.0541,265.7748,111,20.4044,57.2165,19.7903,0.6005,0.0900,1,1.0000
+Hand bigram,Add-one,7.2799,155.4063,124,22.7941,63.9175,19.5282,0.6253,0.1479,2,1.0000
+Hand bigram,Add-0.001,5.7467,53.6949,145,26.6544,74.7423,20.9699,0.6606,0.1644,2,0.0010
+Hand trigram,Add-one,9.3253,641.4990,126,23.1618,64.9485,19.1350,0.6167,0.2476,3,1.0000
+Hand trigram,Add-0.001,6.7735,109.3991,132,24.2647,68.0412,19.9214,0.6309,0.1417,3,0.0010
+KenLM 2,Modified Kneser-Ney,5.2935,39.2196,137,25.1838,70.6186,20.4456,0.6662,0.2504,2,
+KenLM 3,Modified Kneser-Ney,4.8689,29.2193,139,25.5515,71.6495,20.4456,0.6620,0.2910,3,
+KenLM 4,Modified Kneser-Ney,4.8547,28.9338,138,25.3676,71.1340,20.3145,0.6626,0.4220,4,
+KenLM 5,Modified Kneser-Ney,4.8502,28.8442,137,25.1838,70.6186,20.1835,0.6629,0.3543,5,

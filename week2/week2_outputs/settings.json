@@ -1,6 +1,11 @@
 {
+  "model": "Hand bigram",
+  "model_file": "manual_model.json",
+  "smoothing": "Add-0.001",
+  "k": 0.001,
+  "kenlm_reference_order": 2,
   "order": 2,
-  "cutoff_bits": 13.063016724716757,
+  "cutoff_bits": 18.530711133973607,
   "review_budget": 194,
   "corpus_source": "data_splits/train.csv",
   "split_rows": {
@@ -14,9 +19,9 @@
   "validation_unscored": 1,
   "validation_positive": 544,
   "validation_any_edit": 763,
-  "highlighted": 2025,
-  "changed_at_highlight": 511,
+  "highlighted": 2043,
+  "changed_at_highlight": 368,
   "scoring": "Mean syllable surprise in bits. Tags and punctuation provide context.",
   "label": "Tsheg-separated text with tags and punctuation retained. SER above 5%.",
-  "selection": "Smallest order within 1 percentage point of the best validation recall."
+  "selection": "Smallest order within 1 percentage point of best validation recall, then highest recall and lowest perplexity."
 }

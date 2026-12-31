@@ -1,21 +1,21 @@
 ﻿Example,Syllable,Previous,Bits,Syllable count,Pair count,Previous count,Hint
-1,ཆེར་,བློན་,19.742,0,0,147,Unseen syllable.
-2,ཡུལ,དམིགས་,19.011,0,0,147,Unseen syllable.
-3,སླར་,ནི་,18.926,8,0,3132,"Known syllable, unseen pair."
-4,ཨའི་,<s>,18.75,0,0,7701,Unseen syllable.
-5,ཡིདཔ་,འདི་,18.738,0,0,5605,Unseen syllable.
-6,འཁྲིཔ་,འགོ་,18.637,0,0,225,Unseen syllable.
-7,ཁེན་,ཏེ་,18.454,0,0,5444,Unseen syllable.
-8,ཕི་,འ་,18.431,2,0,1534,"Known syllable, unseen pair."
-9,དངས་,<s>,18.28,1,0,7701,"Known syllable, unseen pair."
-10,ཁོའི་,ལུ་,18.196,0,0,3897,Unseen syllable.
-11,ནཱ,བཅས་,18.152,2,0,2725,"Known syllable, unseen pair."
-12,དངུས་,བཅས་,18.152,2,0,2725,"Known syllable, unseen pair."
-13,ཡ,ས་,18.135,0,0,742,Unseen syllable.
-14,ཨམ,ཨ་,17.754,0,0,2070,Unseen syllable.
-15,སྡེ,ཚོགས་,17.752,5,0,1579,"Known syllable, unseen pair."
-16,ཨེའ་,ཚུ་,17.736,0,0,1575,Unseen syllable.
-17,ཚན,སྡེ་,17.701,0,0,442,Unseen syllable.
-18,ཨོང་,གཅིག་,17.614,1,0,1439,"Known syllable, unseen pair."
-19,འཇགས,རང་,17.331,0,0,738,Unseen syllable.
-20,མགྲོན་,ཁང་,17.278,1,0,282,"Known syllable, unseen pair."
+1,འཚོ་,<s>,22.877,10,0,7701,"Known syllable, unseen pair."
+2,ཁྱིམ་,<s>,22.877,14,0,7701,"Known syllable, unseen pair."
+3,ནྰ་,<s>,22.877,7,0,7701,"Known syllable, unseen pair."
+4,རྒཔོ་,<s>,22.877,4,0,7701,"Known syllable, unseen pair."
+5,སྐྱིན་,<s>,22.877,11,0,7701,"Known syllable, unseen pair."
+6,ཨའི་,<s>,22.877,0,0,7701,Unseen syllable.
+7,དངས་,<s>,22.877,1,0,7701,"Known syllable, unseen pair."
+8,ངག་,ད་,22.52,9,0,6010,"Known syllable, unseen pair."
+9,ཤེས་,ད་,22.52,162,0,6010,"Known syllable, unseen pair."
+10,གདོང་,ད་,22.52,31,0,6010,"Known syllable, unseen pair."
+11,ཕབ་,ད་,22.52,35,0,6010,"Known syllable, unseen pair."
+12,ཐེར་,ད་,22.52,60,0,6010,"Known syllable, unseen pair."
+13,ངེའི་,ད་,22.52,10,0,6010,"Known syllable, unseen pair."
+14,འཐོན་,ད་,22.52,249,0,6010,"Known syllable, unseen pair."
+15,ཟད་,འདི་,22.419,12,0,5605,"Known syllable, unseen pair."
+16,ཡན་,འདི་,22.419,9,0,5605,"Known syllable, unseen pair."
+17,མཐོ་,འདི་,22.419,35,0,5605,"Known syllable, unseen pair."
+18,རྩོད་,འདི་,22.419,23,0,5605,"Known syllable, unseen pair."
+19,གཏན་,འདི་,22.419,16,0,5605,"Known syllable, unseen pair."
+20,ཡིདཔ་,འདི་,22.419,0,0,5605,Unseen syllable.
