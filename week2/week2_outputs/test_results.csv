@@ -1,2 +1,2 @@
 ﻿Model,Smoothing,k,Scored,Unscored,Reviews,SER above 5%,Found,Precision %,Recall %,Perplexity
-Hand bigram,Add-0.001,0.0010,974,0,195,482,117,60.0000,24.2739,65.3816
+Bigram,Add-0.001,0.0010,974,0,195,482,117,60.0000,24.2739,65.3816

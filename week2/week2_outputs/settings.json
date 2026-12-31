@@ -1,5 +1,5 @@
 {
-  "model": "Hand bigram",
+  "model": "Bigram",
   "model_file": "manual_model.json",
   "smoothing": "Add-0.001",
   "k": 0.001,
