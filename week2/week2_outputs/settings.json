@@ -2,33 +2,7 @@
   "order": 2,
   "cutoff_bits": 13.063016724716757,
   "review_budget": 194,
-  "corpus_source": "campaign-5-review-pairs-2026-12-21.jsonl",
-  "split_method": "clip number blocks v2",
-  "clip_ranges": {
-    "train": [
-      1,
-      4500
-    ],
-    "validation": [
-      4521,
-      5480
-    ],
-    "test": [
-      5501,
-      6580
-    ]
-  },
-  "gap_ranges": [
-    [
-      4501,
-      4520
-    ],
-    [
-      5481,
-      5500
-    ]
-  ],
-  "excluded_rows": 40,
+  "corpus_source": "data_splits/train.csv",
   "split_rows": {
     "train": 4518,
     "validation": 968,

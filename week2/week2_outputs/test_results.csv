@@ -1,0 +1,2 @@
+﻿Model,Scored,Unscored,Reviews,SER above 5%,Found,Precision %,Recall %,Perplexity
+KenLM 2,974,0,195,482,120,61.5385,24.8963,44.8848
