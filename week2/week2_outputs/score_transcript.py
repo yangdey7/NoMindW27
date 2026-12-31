@@ -1,12 +1,17 @@
 import json
 import re
 import sys
+import unicodedata
 from collections import Counter, namedtuple
 from math import log2
 from pathlib import Path
 from urllib.parse import unquote
 
 Syllable = namedtuple("Syllable", "start end previous word bits")
+
+
+def normalize_transcript(text):
+    return " ".join(unicodedata.normalize("NFC", text).split())
 
 
 def is_syllable(word):
@@ -105,6 +110,7 @@ def mean_bits(rows):
 
 
 def review(text, model, cutoff):
+    text = normalize_transcript(text)
     rows = score(text, model)
     if not rows:
         print("No Dzongkha syllables to score. Check manually.")

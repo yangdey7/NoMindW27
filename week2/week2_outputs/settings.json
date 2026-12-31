@@ -8,6 +8,7 @@
   "cutoff_bits": 18.530711133973607,
   "review_budget": 194,
   "corpus_source": "data_splits/train.csv",
+  "preprocessing": "Unicode NFC and single spaces, keeping punctuation and bracketed tags.",
   "split_rows": {
     "train": 4518,
     "validation": 968,
